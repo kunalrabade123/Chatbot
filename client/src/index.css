@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+
+:root {
+  --bg1:  #212121;
+  --bg2:  #171717;
+  --bg3:  #2a2a2a;
+  --bg4:  #303030;
+  --bd:   #3a3a3a;
+  --bd2:  #444;
+  --t1:   #ececec;
+  --t2:   #a0a0a0;
+  --t3:   #606060;
+  --acc:  #10a37f;
+  --acc2: #0d8a6c;
+  --red:  #ef4444;
+  --amber:#f59e0b;
+  --blue: #3b82f6;
+}
+
+html, body, #root {
+  height: 100%; width: 100%;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: var(--t1);
+  background: var(--bg1);
+}
+body { overflow: hidden; }
+#root { display: flex; }
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bd2); border-radius: 99px; }
+
+@keyframes slideUp   { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeIn    { from{opacity:0} to{opacity:1} }
+@keyframes slideLeft { from{transform:translateX(-100%)} to{transform:translateX(0)} }
+@keyframes pulse3    { 0%,100%{opacity:.3;transform:scale(.75)} 50%{opacity:1;transform:scale(1)} }
+@keyframes recPulse  { 0%,100%{opacity:1} 50%{opacity:.4} }
+@keyframes spin      { to{transform:rotate(360deg)} }
+@keyframes micRing   { 0%{box-shadow:0 0 0 0 rgba(239,68,68,.7)} 70%{box-shadow:0 0 0 10px rgba(239,68,68,0)} 100%{box-shadow:0 0 0 0 rgba(239,68,68,0)} }
+@keyframes scaleIn   { from{opacity:0;transform:scale(.94)} to{opacity:1;transform:scale(1)} }
+
+.msg-in    { animation: slideUp  .22s ease-out; }
+.fade-in   { animation: fadeIn   .18s ease-out; }
+.drawer    { animation: slideLeft .22s ease-out; }
+.scale-in  { animation: scaleIn  .2s ease-out; }
+.spin      { animation: spin      .8s linear infinite; }
+
+/* typing dots */
+.dot {
+  width:7px; height:7px; border-radius:50%;
+  background:#10a37f; display:inline-block;
+  animation: pulse3 1.3s ease-in-out infinite;
+}
+
+/* recording indicator dot (positioned absolute inside mic button) */
+.rec-dot {
+  position:absolute; top:6px; right:6px;
+  width:7px; height:7px; border-radius:50%; background:#ef4444;
+  animation: recPulse 1.1s ease-in-out infinite;
+}
+
+/* mic button active state */
+.mic-active {
+  background: rgba(239,68,68,.15) !important;
+  border-radius: 8px;
+  animation: micRing 1.2s ease-out infinite;
+}
+
+.overlay { position:fixed; inset:0; background:rgba(0,0,0,.55); z-index:40; }

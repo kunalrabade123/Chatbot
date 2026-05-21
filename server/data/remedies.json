@@ -1,0 +1,538 @@
+{
+  "conditions": {
+    "viral_fever": {
+      "keywords": {
+        "english": ["fever", "temperature", "high temp", "pyrexia"],
+        "hindi": ["बुखार", "ज्वर", "तेज बुखार"],
+        "marathi": ["ताप", "तापमान", "ताप आला"]
+      },
+      "english": {
+        "name": "Viral Fever",
+        "severity": "Mild to Moderate",
+        "description": "Your symptoms may indicate a common viral infection which usually improves with proper rest and hydration.",
+        "remedies": [
+          "Drink plenty of warm fluids and water to stay hydrated.",
+          "Take adequate rest and avoid heavy physical activity.",
+          "Use a light blanket and monitor body temperature regularly.",
+          "Eat light and nutritious food such as khichdi, soup, or fruits."
+        ],
+        "recommendedMedicines": [
+          { "name": "Paracetamol", "usage": "Can help reduce fever and body pain.", "warning": "Take only as per recommended dosage." }
+        ],
+        "dietSuggestions": ["Coconut water", "Fresh fruit juice", "Soup", "ORS"],
+        "thingsToAvoid": ["Cold drinks", "Oily food", "Overexertion", "Skipping meals"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "Consult a doctor immediately if fever exceeds 103°F, breathing difficulty occurs, or symptoms continue for more than 3 days."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "Persistent fever may require medical evaluation." }
+      },
+      "hindi": {
+        "name": "वायरल फीवर",
+        "severity": "हल्का से मध्यम",
+        "description": "आपके लक्षण सामान्य वायरल संक्रमण के हो सकते हैं जो आराम और पर्याप्त पानी से ठीक हो जाते हैं।",
+        "remedies": [
+          "पर्याप्त पानी पिएं।",
+          "आराम करें।",
+          "हल्का और पौष्टिक भोजन लें।",
+          "शरीर का तापमान जांचते रहें।"
+        ],
+        "recommendedMedicines": [
+          { "name": "पैरासिटामोल", "usage": "बुखार और बदन दर्द कम करने में मदद करता है।", "warning": "केवल अनुशंसित खुराक लें।" }
+        ],
+        "dietSuggestions": ["नारियल पानी", "ताजा फलों का रस", "सूप", "ORS"],
+        "thingsToAvoid": ["ठंडे पेय", "तेलीय खाना", "अत्यधिक परिश्रम", "खाना छोड़ना"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "यदि तेज बुखार 3 दिन से अधिक रहे तो डॉक्टर से संपर्क करें।"
+        },
+        "doctorConsultation": { "recommended": true, "reason": "लगातार बुखार के लिए चिकित्सा मूल्यांकन आवश्यक हो सकता है।" }
+      },
+      "marathi": {
+        "name": "व्हायरल ताप",
+        "severity": "सौम्य ते मध्यम",
+        "description": "तुमची लक्षणे सामान्य व्हायरल संसर्गाची असू शकतात जी विश्रांती आणि पाण्याने बरी होतात।",
+        "remedies": [
+          "भरपूर पाणी प्या.",
+          "पुरेशी विश्रांती घ्या.",
+          "हलका आणि पौष्टिक आहार घ्या.",
+          "शरीराचे तापमान तपासत राहा."
+        ],
+        "recommendedMedicines": [
+          { "name": "पॅरासिटामॉल", "usage": "ताप आणि अंगदुखी कमी करण्यास मदत करते.", "warning": "केवळ शिफारस केलेल्या मात्रेत घ्या." }
+        ],
+        "dietSuggestions": ["नारळ पाणी", "ताजा फळांचा रस", "सूप", "ORS"],
+        "thingsToAvoid": ["थंड पेये", "तेलकट अन्न", "जास्त श्रम", "जेवण सोडणे"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "ताप 3 दिवसांपेक्षा जास्त राहिल्यास डॉक्टरांचा सल्ला घ्या."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "सतत तापासाठी वैद्यकीय तपासणी आवश्यक असू शकते." }
+      }
+    },
+    "cold_cough": {
+      "keywords": {
+        "english": ["cold", "cough", "runny nose", "sore throat", "sneezing", "congestion", "blocked nose"],
+        "hindi": ["सर्दी", "खांसी", "जुकाम", "गले में दर्द", "छींक", "नाक बंद"],
+        "marathi": ["सर्दी", "खोकला", "वाहणारे नाक", "घसा दुखणे", "शिंका"]
+      },
+      "english": {
+        "name": "Common Cold & Cough",
+        "severity": "Mild",
+        "description": "You seem to have a common cold. It is usually caused by a viral infection and resolves within 7–10 days.",
+        "remedies": [
+          "Inhale steam to relieve nasal congestion.",
+          "Gargle with warm salt water twice daily.",
+          "Drink warm water, honey-lemon tea, or ginger tea.",
+          "Rest well and keep yourself warm."
+        ],
+        "recommendedMedicines": [
+          { "name": "Cetirizine", "usage": "Helps with runny nose and sneezing.", "warning": "May cause drowsiness. Do not drive after taking." },
+          { "name": "Cough syrup (Benadryl / Honitus)", "usage": "Soothes throat and reduces cough.", "warning": "Follow dosage on label." }
+        ],
+        "dietSuggestions": ["Warm soup", "Honey", "Ginger tea", "Tulsi kadha"],
+        "thingsToAvoid": ["Cold water", "Ice cream", "Air conditioning", "Dust exposure"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "See a doctor if you develop high fever, chest pain, or difficulty breathing."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "Most colds resolve on their own within a week." }
+      },
+      "hindi": {
+        "name": "सर्दी और खांसी",
+        "severity": "हल्का",
+        "description": "आपको सामान्य सर्दी-खांसी हो सकती है। यह आमतौर पर 7-10 दिनों में ठीक हो जाती है।",
+        "remedies": [
+          "भाप लें।",
+          "गर्म नमक के पानी से गरारे करें।",
+          "अदरक-शहद-नींबू की चाय पिएं।",
+          "गर्म रहें और आराम करें।"
+        ],
+        "recommendedMedicines": [
+          { "name": "सेटिरिज़िन", "usage": "बहती नाक और छींक में राहत देता है।", "warning": "नींद आ सकती है। वाहन न चलाएं।" }
+        ],
+        "dietSuggestions": ["गर्म सूप", "शहद", "अदरक की चाय", "तुलसी काढ़ा"],
+        "thingsToAvoid": ["ठंडा पानी", "आइसक्रीम", "AC", "धूल"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "तेज बुखार, सीने में दर्द या सांस लेने में दिक्कत हो तो डॉक्टर से मिलें।"
+        },
+        "doctorConsultation": { "recommended": false, "reason": "सामान्य सर्दी एक हफ्ते में ठीक हो जाती है।" }
+      },
+      "marathi": {
+        "name": "सर्दी आणि खोकला",
+        "severity": "सौम्य",
+        "description": "तुम्हाला सामान्य सर्दी-खोकला असू शकतो. हे साधारण 7-10 दिवसांत बरे होते.",
+        "remedies": [
+          "वाफ घ्या.",
+          "कोमट मिठाच्या पाण्याने गुळण्या करा.",
+          "आले-मध-लिंबाचा चहा प्या.",
+          "उबदार राहा आणि विश्रांती घ्या."
+        ],
+        "recommendedMedicines": [
+          { "name": "सेटिरिझिन", "usage": "वाहणारे नाक आणि शिंकांसाठी उपयुक्त.", "warning": "झोप येऊ शकते. वाहन चालवू नका." }
+        ],
+        "dietSuggestions": ["कोमट सूप", "मध", "आल्याचा चहा", "तुळशीचा काढा"],
+        "thingsToAvoid": ["थंड पाणी", "आईस्क्रीम", "AC", "धूळ"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "तेज ताप, छातीत दुखणे किंवा श्वास घेण्यास त्रास झाल्यास डॉक्टरांकडे जा."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "सामान्य सर्दी एका आठवड्यात बरी होते." }
+      }
+    },
+    "headache": {
+      "keywords": {
+        "english": ["headache", "head pain", "migraine", "head ache", "head hurts", "throbbing head"],
+        "hindi": ["सिरदर्द", "सिर दर्द", "माथे में दर्द", "माइग्रेन"],
+        "marathi": ["डोकेदुखी", "डोके दुखणे", "माथा दुखणे"]
+      },
+      "english": {
+        "name": "Headache",
+        "severity": "Mild to Moderate",
+        "description": "Headaches are often caused by dehydration, stress, lack of sleep, or eye strain.",
+        "remedies": [
+          "Drink a glass of water — dehydration is a common cause.",
+          "Rest in a quiet, dark room.",
+          "Apply a cold or warm compress on your forehead.",
+          "Massage your temples gently."
+        ],
+        "recommendedMedicines": [
+          { "name": "Paracetamol / Crocin", "usage": "Relieves mild to moderate headache.", "warning": "Do not exceed 4g per day." }
+        ],
+        "dietSuggestions": ["Water", "Electrolyte drinks", "Bananas", "Light meals"],
+        "thingsToAvoid": ["Bright screens", "Loud noise", "Caffeine excess", "Skipping meals"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "Seek immediate care if headache is sudden and severe ('thunderclap'), or accompanied by vision changes, confusion, or neck stiffness."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "Most headaches resolve with rest and hydration." }
+      },
+      "hindi": {
+        "name": "सिरदर्द",
+        "severity": "हल्का से मध्यम",
+        "description": "सिरदर्द अक्सर पानी की कमी, तनाव, नींद की कमी या आंखों की थकान के कारण होता है।",
+        "remedies": [
+          "एक गिलास पानी पिएं।",
+          "शांत और अंधेरे कमरे में आराम करें।",
+          "माथे पर ठंडा या गर्म कपड़ा रखें।",
+          "कनपटी पर हल्के हाथ से मालिश करें।"
+        ],
+        "recommendedMedicines": [
+          { "name": "पैरासिटामोल / क्रोसिन", "usage": "हल्के से मध्यम सिरदर्द में राहत देता है।", "warning": "प्रतिदिन 4 ग्राम से अधिक न लें।" }
+        ],
+        "dietSuggestions": ["पानी", "इलेक्ट्रोलाइट पेय", "केला", "हल्का भोजन"],
+        "thingsToAvoid": ["तेज स्क्रीन", "शोर", "अत्यधिक कैफीन", "खाना छोड़ना"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "अचानक तेज सिरदर्द, दृष्टि परिवर्तन या गर्दन में अकड़न हो तो तुरंत डॉक्टर से मिलें।"
+        },
+        "doctorConsultation": { "recommended": false, "reason": "अधिकतर सिरदर्द आराम और पानी से ठीक हो जाते हैं।" }
+      },
+      "marathi": {
+        "name": "डोकेदुखी",
+        "severity": "सौम्य ते मध्यम",
+        "description": "डोकेदुखी बहुधा पाण्याची कमतरता, ताण, झोपेची कमतरता किंवा डोळ्यांच्या थकवामुळे होते.",
+        "remedies": [
+          "एक ग्लास पाणी प्या.",
+          "शांत आणि अंधाऱ्या खोलीत विश्रांती घ्या.",
+          "कपाळावर थंड किंवा उबदार कापड ठेवा.",
+          "कनपटीवर हळुवार मालिश करा."
+        ],
+        "recommendedMedicines": [
+          { "name": "पॅरासिटामॉल / क्रोसिन", "usage": "सौम्य ते मध्यम डोकेदुखीसाठी उपयुक्त.", "warning": "दिवसाला 4 ग्रॅमपेक्षा जास्त घेऊ नका." }
+        ],
+        "dietSuggestions": ["पाणी", "इलेक्ट्रोलाइट पेये", "केळी", "हलके जेवण"],
+        "thingsToAvoid": ["तेजस्वी स्क्रीन", "मोठा आवाज", "जास्त कॅफीन", "जेवण सोडणे"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "अचानक तीव्र डोकेदुखी, दृष्टी बदल किंवा मान अवघडल्यास ताबडतोब डॉक्टरांकडे जा."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "बहुतेक डोकेदुखी विश्रांती आणि पाण्याने बरी होते." }
+      }
+    },
+    "stomach_pain": {
+      "keywords": {
+        "english": ["stomach pain", "stomach ache", "abdominal pain", "belly pain", "tummy ache", "gut pain", "stomach cramp"],
+        "hindi": ["पेट दर्द", "पेट में दर्द", "उदर पीड़ा", "पेट में मरोड़"],
+        "marathi": ["पोटदुखी", "पोट दुखणे", "पोटात दुखणे"]
+      },
+      "english": {
+        "name": "Stomach Pain / Abdominal Discomfort",
+        "severity": "Mild to Moderate",
+        "description": "Stomach pain can result from indigestion, gas, acidity, or a minor stomach infection.",
+        "remedies": [
+          "Drink warm water or ginger tea.",
+          "Place a warm compress on your abdomen.",
+          "Eat small, light meals and avoid spicy food.",
+          "Walk gently to help relieve gas."
+        ],
+        "recommendedMedicines": [
+          { "name": "Antacid (Gelusil / Eno)", "usage": "Relieves acidity and gas.", "warning": "Do not use for more than 2 weeks continuously." },
+          { "name": "Drotin / Buscopan", "usage": "Helps with stomach cramps.", "warning": "Consult a doctor before using." }
+        ],
+        "dietSuggestions": ["Plain rice", "Curd", "Bananas", "Toast", "Coconut water"],
+        "thingsToAvoid": ["Spicy food", "Fried food", "Alcohol", "Caffeine"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "Go to the emergency room if you have severe sharp pain, blood in stool, or pain lasting more than 6 hours."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "Persistent stomach pain warrants medical evaluation." }
+      },
+      "hindi": {
+        "name": "पेट दर्द / उदर असुविधा",
+        "severity": "हल्का से मध्यम",
+        "description": "पेट दर्द अपच, गैस, एसिडिटी या हल्के संक्रमण के कारण हो सकता है।",
+        "remedies": [
+          "गर्म पानी या अदरक की चाय पिएं।",
+          "पेट पर गर्म सेक लगाएं।",
+          "हल्का और छोटा भोजन करें।",
+          "गैस से राहत के लिए थोड़ा टहलें।"
+        ],
+        "recommendedMedicines": [
+          { "name": "एंटासिड (Gelusil / Eno)", "usage": "एसिडिटी और गैस में राहत देता है।", "warning": "लगातार 2 हफ्ते से अधिक उपयोग न करें।" }
+        ],
+        "dietSuggestions": ["सादा चावल", "दही", "केला", "टोस्ट", "नारियल पानी"],
+        "thingsToAvoid": ["मसालेदार खाना", "तला हुआ खाना", "शराब", "कैफीन"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "तेज दर्द, मल में खून या 6 घंटे से अधिक दर्द होने पर तुरंत डॉक्टर से मिलें।"
+        },
+        "doctorConsultation": { "recommended": true, "reason": "लगातार पेट दर्द के लिए चिकित्सा जांच जरूरी है।" }
+      },
+      "marathi": {
+        "name": "पोटदुखी / उदर अस्वस्थता",
+        "severity": "सौम्य ते मध्यम",
+        "description": "पोटदुखी अपचन, गॅस, आम्लता किंवा सौम्य संसर्गामुळे होऊ शकते.",
+        "remedies": [
+          "कोमट पाणी किंवा आल्याचा चहा प्या.",
+          "पोटावर उबदार शेक द्या.",
+          "हलके आणि थोडे जेवण घ्या.",
+          "गॅससाठी हळुवार चाला."
+        ],
+        "recommendedMedicines": [
+          { "name": "अँटासिड (Gelusil / Eno)", "usage": "आम्लता आणि गॅससाठी उपयुक्त.", "warning": "सतत 2 आठवड्यांपेक्षा जास्त वापरू नका." }
+        ],
+        "dietSuggestions": ["साधा भात", "दही", "केळी", "टोस्ट", "नारळ पाणी"],
+        "thingsToAvoid": ["तिखट अन्न", "तळलेले अन्न", "दारू", "कॅफीन"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "तीव्र वेदना, मलात रक्त किंवा 6 तासांपेक्षा जास्त दुखणे असल्यास ताबडतोब डॉक्टरांकडे जा."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "सतत पोटदुखीसाठी वैद्यकीय तपासणी आवश्यक आहे." }
+      }
+    },
+    "vomiting": {
+      "keywords": {
+        "english": ["vomiting", "nausea", "vomit", "throwing up", "feeling sick", "puking"],
+        "hindi": ["उल्टी", "जी मिचलाना", "मतली", "उबकाई"],
+        "marathi": ["उलटी", "मळमळ", "ओकारी", "उलट्या"]
+      },
+      "english": {
+        "name": "Nausea & Vomiting",
+        "severity": "Mild to Moderate",
+        "description": "Nausea and vomiting may be caused by food poisoning, motion sickness, viral infection, or acidity.",
+        "remedies": [
+          "Sip small amounts of water or ORS frequently.",
+          "Eat plain crackers or dry toast.",
+          "Inhale fresh air and rest.",
+          "Try ginger — chew a small piece or drink ginger tea."
+        ],
+        "recommendedMedicines": [
+          { "name": "Domperidone (Domstal)", "usage": "Reduces nausea and vomiting.", "warning": "Not for children under 12 without prescription." }
+        ],
+        "dietSuggestions": ["ORS", "Coconut water", "Plain rice", "Banana", "Toast"],
+        "thingsToAvoid": ["Solid foods until vomiting stops", "Spicy or oily food", "Dairy products temporarily"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "Seek emergency care if vomiting is accompanied by severe abdominal pain, blood in vomit, high fever, or signs of dehydration."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "Persistent vomiting can lead to dehydration." }
+      },
+      "hindi": {
+        "name": "जी मिचलाना और उल्टी",
+        "severity": "हल्का से मध्यम",
+        "description": "उल्टी और मतली फूड पॉइजनिंग, वायरल संक्रमण या एसिडिटी के कारण हो सकती है।",
+        "remedies": [
+          "थोड़ा-थोड़ा पानी या ORS पिएं।",
+          "सादे बिस्किट या टोस्ट खाएं।",
+          "ताजी हवा में रहें और आराम करें।",
+          "अदरक का टुकड़ा चबाएं या अदरक की चाय पिएं।"
+        ],
+        "recommendedMedicines": [
+          { "name": "डोम्पेरिडोन (Domstal)", "usage": "मतली और उल्टी कम करता है।", "warning": "12 साल से कम बच्चों को डॉक्टर की सलाह के बिना न दें।" }
+        ],
+        "dietSuggestions": ["ORS", "नारियल पानी", "सादा चावल", "केला", "टोस्ट"],
+        "thingsToAvoid": ["उल्टी बंद होने तक ठोस भोजन", "मसालेदार खाना", "डेयरी उत्पाद"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "उल्टी के साथ तेज दर्द, खून या निर्जलीकरण के लक्षण हों तो तुरंत डॉक्टर से मिलें।"
+        },
+        "doctorConsultation": { "recommended": true, "reason": "बार-बार उल्टी से शरीर में पानी की कमी हो सकती है।" }
+      },
+      "marathi": {
+        "name": "मळमळ आणि उलट्या",
+        "severity": "सौम्य ते मध्यम",
+        "description": "उलट्या आणि मळमळ अन्नातील विषबाधा, व्हायरल संसर्ग किंवा आम्लतेमुळे होऊ शकते.",
+        "remedies": [
+          "थोडे थोडे पाणी किंवा ORS प्या.",
+          "साधे बिस्किट किंवा टोस्ट खा.",
+          "ताजी हवेत राहा आणि विश्रांती घ्या.",
+          "आल्याचा छोटा तुकडा चावा किंवा आल्याचा चहा प्या."
+        ],
+        "recommendedMedicines": [
+          { "name": "डोम्पेरिडोन (Domstal)", "usage": "मळमळ आणि उलट्या कमी करते.", "warning": "12 वर्षाखालील मुलांना डॉक्टरांच्या सल्ल्याशिवाय देऊ नका." }
+        ],
+        "dietSuggestions": ["ORS", "नारळ पाणी", "साधा भात", "केळी", "टोस्ट"],
+        "thingsToAvoid": ["उलट्या थांबेपर्यंत घन अन्न", "तिखट अन्न", "दुग्धजन्य पदार्थ"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "उलट्यांसह तीव्र वेदना, रक्त किंवा निर्जलीकरणाची चिन्हे असल्यास ताबडतोब डॉक्टरांकडे जा."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "सतत उलट्यांमुळे शरीरात पाण्याची कमतरता होऊ शकते." }
+      }
+    },
+    "body_pain": {
+      "keywords": {
+        "english": ["body pain", "body ache", "muscle pain", "muscle ache", "joint pain", "back pain", "leg pain", "fatigue", "weakness", "tired"],
+        "hindi": ["बदन दर्द", "शरीर दर्द", "मांसपेशी दर्द", "जोड़ों में दर्द", "कमजोरी", "थकान"],
+        "marathi": ["अंगदुखी", "शरीर दुखणे", "स्नायू दुखणे", "थकवा", "अशक्तपणा"]
+      },
+      "english": {
+        "name": "Body Pain / Weakness",
+        "severity": "Mild to Moderate",
+        "description": "Body aches and weakness are commonly associated with viral infections, overexertion, or nutritional deficiency.",
+        "remedies": [
+          "Take adequate rest.",
+          "Apply a warm compress on painful areas.",
+          "Stay hydrated with water and electrolytes.",
+          "Light stretching can help relieve muscle tension."
+        ],
+        "recommendedMedicines": [
+          { "name": "Paracetamol / Ibuprofen", "usage": "Reduces body pain and inflammation.", "warning": "Take with food. Avoid ibuprofen on empty stomach." }
+        ],
+        "dietSuggestions": ["Protein-rich food", "Bananas", "Warm soup", "Electrolyte drinks"],
+        "thingsToAvoid": ["Heavy physical activity", "Alcohol", "Skipping meals"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "See a doctor if pain is severe, localized, or accompanied by swelling, fever, or lasts more than a week."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "Most body aches resolve with rest and hydration." }
+      },
+      "hindi": {
+        "name": "बदन दर्द / कमजोरी",
+        "severity": "हल्का से मध्यम",
+        "description": "बदन दर्द और कमजोरी अक्सर वायरल संक्रमण, अधिक मेहनत या पोषण की कमी से होती है।",
+        "remedies": [
+          "पर्याप्त आराम करें।",
+          "दर्द वाली जगह पर गर्म सेक लगाएं।",
+          "पानी और इलेक्ट्रोलाइट पिएं।",
+          "हल्की स्ट्रेचिंग से मांसपेशियों का दर्द कम हो सकता है।"
+        ],
+        "recommendedMedicines": [
+          { "name": "पैरासिटामोल / आइबुप्रोफेन", "usage": "बदन दर्द और सूजन कम करता है।", "warning": "खाने के साथ लें। खाली पेट आइबुप्रोफेन न लें।" }
+        ],
+        "dietSuggestions": ["प्रोटीन युक्त भोजन", "केला", "गर्म सूप", "इलेक्ट्रोलाइट पेय"],
+        "thingsToAvoid": ["भारी व्यायाम", "शराब", "खाना छोड़ना"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "दर्द तेज हो, सूजन हो या एक हफ्ते से अधिक रहे तो डॉक्टर से मिलें।"
+        },
+        "doctorConsultation": { "recommended": false, "reason": "अधिकतर बदन दर्द आराम और पानी से ठीक हो जाता है।" }
+      },
+      "marathi": {
+        "name": "अंगदुखी / अशक्तपणा",
+        "severity": "सौम्य ते मध्यम",
+        "description": "अंगदुखी आणि अशक्तपणा बहुधा व्हायरल संसर्ग, जास्त श्रम किंवा पोषणाच्या कमतरतेमुळे होतो.",
+        "remedies": [
+          "पुरेशी विश्रांती घ्या.",
+          "दुखण्याच्या जागी उबदार शेक द्या.",
+          "पाणी आणि इलेक्ट्रोलाइट प्या.",
+          "हलके स्ट्रेचिंग केल्यास स्नायूंचा ताण कमी होतो."
+        ],
+        "recommendedMedicines": [
+          { "name": "पॅरासिटामॉल / आयबुप्रोफेन", "usage": "अंगदुखी आणि जळजळ कमी करते.", "warning": "जेवणासोबत घ्या. रिकाम्या पोटी आयबुप्रोफेन घेऊ नका." }
+        ],
+        "dietSuggestions": ["प्रथिनयुक्त अन्न", "केळी", "कोमट सूप", "इलेक्ट्रोलाइट पेये"],
+        "thingsToAvoid": ["जड व्यायाम", "दारू", "जेवण सोडणे"],
+        "emergencyWarning": {
+          "required": false,
+          "message": "दुखणे तीव्र असल्यास, सूज असल्यास किंवा एक आठवड्यापेक्षा जास्त राहिल्यास डॉक्टरांकडे जा."
+        },
+        "doctorConsultation": { "recommended": false, "reason": "बहुतेक अंगदुखी विश्रांती आणि पाण्याने बरी होते." }
+      }
+    },
+    "dehydration": {
+      "keywords": {
+        "english": ["dehydration", "thirsty", "dry mouth", "no urine", "dizziness", "dizzy", "lightheaded"],
+        "hindi": ["निर्जलीकरण", "प्यास", "मुंह सूखना", "चक्कर", "कमजोरी"],
+        "marathi": ["निर्जलीकरण", "तहान", "तोंड कोरडे", "चक्कर", "अशक्तपणा"]
+      },
+      "english": {
+        "name": "Dehydration",
+        "severity": "Mild to Severe",
+        "description": "Dehydration occurs when the body loses more fluids than it takes in. It can follow vomiting, diarrhea, or excessive sweating.",
+        "remedies": [
+          "Drink ORS (Oral Rehydration Solution) immediately.",
+          "Sip water frequently — small amounts at a time.",
+          "Drink coconut water or electrolyte drinks.",
+          "Rest and avoid sun exposure."
+        ],
+        "recommendedMedicines": [
+          { "name": "ORS (Electral / Pedialyte)", "usage": "Replenishes lost fluids and salts.", "warning": "Prepare as per instructions on the packet." }
+        ],
+        "dietSuggestions": ["ORS", "Coconut water", "Watermelon", "Cucumber", "Lemon water"],
+        "thingsToAvoid": ["Caffeinated drinks", "Alcohol", "Sugary sodas", "Physical exertion"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "Go to the hospital if you feel extremely weak, have no urination for 8+ hours, or feel confused."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "Severe dehydration requires IV fluids and medical attention." }
+      },
+      "hindi": {
+        "name": "निर्जलीकरण",
+        "severity": "हल्का से गंभीर",
+        "description": "निर्जलीकरण तब होता है जब शरीर से तरल पदार्थ बाहर निकलता है, जैसे उल्टी, दस्त या पसीने के बाद।",
+        "remedies": [
+          "तुरंत ORS पिएं।",
+          "थोड़ा-थोड़ा पानी पिएं।",
+          "नारियल पानी या इलेक्ट्रोलाइट पेय लें।",
+          "आराम करें और धूप से बचें।"
+        ],
+        "recommendedMedicines": [
+          { "name": "ORS (Electral)", "usage": "खोए हुए तरल और नमक की भरपाई करता है।", "warning": "पैकेट पर दिए निर्देशानुसार तैयार करें।" }
+        ],
+        "dietSuggestions": ["ORS", "नारियल पानी", "तरबूज", "खीरा", "नींबू पानी"],
+        "thingsToAvoid": ["कैफीन युक्त पेय", "शराब", "मीठे सोडे", "शारीरिक मेहनत"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "अत्यधिक कमजोरी, 8 घंटे से पेशाब न होना या भ्रम की स्थिति में तुरंत अस्पताल जाएं।"
+        },
+        "doctorConsultation": { "recommended": true, "reason": "गंभीर निर्जलीकरण में IV तरल पदार्थ और चिकित्सा देखभाल आवश्यक है।" }
+      },
+      "marathi": {
+        "name": "निर्जलीकरण",
+        "severity": "सौम्य ते गंभीर",
+        "description": "निर्जलीकरण तेव्हा होते जेव्हा शरीरातून जास्त द्रव बाहेर पडतो, जसे उलट्या, जुलाब किंवा घाम.",
+        "remedies": [
+          "लगेच ORS प्या.",
+          "थोडे थोडे पाणी प्या.",
+          "नारळ पाणी किंवा इलेक्ट्रोलाइट पेये घ्या.",
+          "विश्रांती घ्या आणि उन्हात जाऊ नका."
+        ],
+        "recommendedMedicines": [
+          { "name": "ORS (Electral)", "usage": "गमावलेले द्रव आणि क्षार परत मिळवतो.", "warning": "पाकिटावरील सूचनांनुसार तयार करा." }
+        ],
+        "dietSuggestions": ["ORS", "नारळ पाणी", "कलिंगड", "काकडी", "लिंबू पाणी"],
+        "thingsToAvoid": ["कॅफीन पेये", "दारू", "साखरयुक्त सोडे", "शारीरिक श्रम"],
+        "emergencyWarning": {
+          "required": true,
+          "message": "अत्यंत अशक्तपणा, 8+ तास लघवी न होणे किंवा गोंधळल्यास ताबडतोब रुग्णालयात जा."
+        },
+        "doctorConsultation": { "recommended": true, "reason": "तीव्र निर्जलीकरणासाठी IV द्रव आणि वैद्यकीय मदत आवश्यक आहे." }
+      }
+    }
+  },
+  "fallback": {
+    "english": {
+      "name": "General Discomfort",
+      "severity": "Unknown",
+      "description": "I couldn't identify a specific condition from your symptoms. Here are some general tips.",
+      "remedies": [
+        "Rest well and stay hydrated.",
+        "Eat light, nutritious food.",
+        "Monitor your symptoms over the next 24 hours."
+      ],
+      "recommendedMedicines": [],
+      "dietSuggestions": ["Water", "Fruits", "Soup"],
+      "thingsToAvoid": ["Stress", "Junk food"],
+      "emergencyWarning": {
+        "required": false,
+        "message": "If symptoms worsen or new symptoms appear, please consult a doctor."
+      },
+      "doctorConsultation": { "recommended": true, "reason": "For unidentified symptoms, a medical consultation is advisable." }
+    },
+    "hindi": {
+      "name": "सामान्य असुविधा",
+      "severity": "अज्ञात",
+      "description": "मैं आपके लक्षणों से कोई विशेष स्थिति पहचान नहीं सका। यहाँ कुछ सामान्य सुझाव हैं।",
+      "remedies": ["आराम करें और पानी पिएं।", "हल्का पौष्टिक भोजन करें।", "अगले 24 घंटे लक्षणों पर नजर रखें।"],
+      "recommendedMedicines": [],
+      "dietSuggestions": ["पानी", "फल", "सूप"],
+      "thingsToAvoid": ["तनाव", "जंक फूड"],
+      "emergencyWarning": { "required": false, "message": "लक्षण बढ़ें तो डॉक्टर से मिलें।" },
+      "doctorConsultation": { "recommended": true, "reason": "अज्ञात लक्षणों के लिए चिकित्सा सलाह उचित है।" }
+    },
+    "marathi": {
+      "name": "सामान्य अस्वस्थता",
+      "severity": "अज्ञात",
+      "description": "मी तुमच्या लक्षणांवरून कोणती विशिष्ट स्थिती ओळखू शकलो नाही. येथे काही सामान्य सूचना आहेत.",
+      "remedies": ["विश्रांती घ्या आणि पाणी प्या.", "हलके पौष्टिक जेवण घ्या.", "पुढच्या 24 तासांत लक्षणे पाहा."],
+      "recommendedMedicines": [],
+      "dietSuggestions": ["पाणी", "फळे", "सूप"],
+      "thingsToAvoid": ["ताण", "जंक फूड"],
+      "emergencyWarning": { "required": false, "message": "लक्षणे वाढल्यास डॉक्टरांकडे जा." },
+      "doctorConsultation": { "recommended": true, "reason": "अज्ञात लक्षणांसाठी वैद्यकीय सल्ला योग्य आहे." }
+    }
+  }
+}
